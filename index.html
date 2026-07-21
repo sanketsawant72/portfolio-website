@@ -1,0 +1,751 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sanket Sawant | Full Stack Developer & AI/ML Enthusiast</title>
+  <meta name="description" content="Sanket Sawant — Computer Engineering student at ADCET Ashta. Full Stack Developer, AI & ML enthusiast, seeking software internships." />
+  <meta property="og:title" content="Sanket Sawant | Developer Portfolio" />
+  <meta property="og:description" content="Full Stack Developer & AI/ML Enthusiast. Computer Engineering student at ADCET Ashta." />
+  <meta property="og:image" content="assets/images/profile.png" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body class="light-theme">
+
+<!-- ░░░ NAVBAR ░░░ -->
+<header class="navbar" id="navbar">
+  <nav class="nav-menu" id="nav-menu" role="navigation" aria-label="Main navigation">
+    <a href="#home"         class="nav-link" data-section="home">Home</a>
+    <a href="#about"        class="nav-link" data-section="about">About</a>
+    <a href="#education"    class="nav-link" data-section="education">Education</a>
+    <a href="#skills"       class="nav-link" data-section="skills">Skills</a>
+    <a href="#projects"     class="nav-link" data-section="projects">Projects</a>
+    <a href="#experience"   class="nav-link" data-section="experience">Experience</a>
+    <a href="#certificates" class="nav-link" data-section="certificates">Certificates</a>
+    <a href="#achievements" class="nav-link" data-section="achievements">Achievements</a>
+    <a href="#contact"      class="nav-link" data-section="contact">Contact</a>
+  </nav>
+  <div class="nav-actions">
+    <button id="theme-btn" class="icon-btn" aria-label="Toggle dark/light mode">
+      <i class="fa-solid fa-moon" id="theme-icon"></i>
+    </button>
+    <a href="assets/docs/Sanket_Sawant.pdf" download class="nav-resume-btn">
+      <i class="fa-solid fa-download"></i> Resume
+    </a>
+    <button id="menu-btn" class="icon-btn menu-btn" aria-label="Toggle mobile menu" aria-expanded="false">
+      <i class="fa-solid fa-bars" id="menu-icon"></i>
+    </button>
+  </div>
+</header>
+
+<!-- ░░░ HERO ░░░ -->
+<section id="home" class="hero">
+  <div class="container hero-grid">
+    <div class="hero-content reveal-left">
+      <!-- <div class="hero-badge">
+        <span class="status-dot"></span>
+        Open to Internships
+      </div> -->
+      <h1 class="hero-title">
+        Hi, I'm Sanket Sawant<span class="gradient-text"></span>
+      </h1>
+      <h2 class="hero-subtitle">
+        <span id="typing-text"></span>
+        <span class="cursor">|</span>
+      </h2>
+      <p class="hero-desc">
+        Computer Engineering student passionate about software development, web technologies, and AI/ML. 
+        Experienced in developing responsive web applications, backend systems, REST APIs, and machine learning 
+        solutions to address real-world challenges.
+      </p>
+      <div class="hero-cta">
+        <a href="assets/docs/Sanket_Sawant.pdf" download class="btn btn-primary">
+          <i class="fa-solid fa-download"></i> Download CV
+        </a>
+        <a href="#projects" class="btn btn-outline">
+          <i class="fa-solid fa-code"></i> View Projects
+        </a>
+        <a href="#contact" class="btn btn-ghost">
+          <i class="fa-solid fa-envelope"></i> Let's Talk
+        </a>
+      </div>
+      <div class="hero-socials">
+        <a href="https://github.com/sanketsawant72/" target="_blank" rel="noopener" aria-label="GitHub" class="social-link">
+          <i class="fa-brands fa-github"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/sanket-sawant72/" target="_blank" rel="noopener" aria-label="LinkedIn" class="social-link">
+          <i class="fa-brands fa-linkedin"></i>
+        </a>
+        <a href="mailto:sanketsawant0072@gmail.com" aria-label="Email" class="social-link">
+          <i class="fa-solid fa-envelope"></i>
+        </a>
+        <a href="tel:+919112658473" aria-label="Phone" class="social-link">
+          <i class="fa-solid fa-phone"></i>
+        </a>
+      </div>
+    </div>
+    <div class="hero-image reveal-right">
+      <div class="hero-img-wrapper">
+        <img src="assets/images/profile.png" alt="Sanket Sawant profile picture" loading="lazy" />
+        <div class="hero-img-glow"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ░░░ ABOUT ░░░ -->
+<section id="about" class="about section-pad">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="section-eyebrow">Get to know me</p>
+      <h2 class="section-title"> <span class="gradient-text">About Me</span></h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-text reveal-left">
+        <p>
+          I'm <strong>Sanket Sawant</strong>, a B.Tech Computer Engineering (IoT &amp; CSBT) student at 
+          <strong>ADCET, Ashta</strong>. I build full-stack web applications using the MERN stack and 
+          apply Machine Learning to real-world datasets.
+        </p>
+        <p>
+          My interests span <strong>Web Development</strong>, <strong>Backend Engineering</strong>, and 
+          <strong>AI/ML</strong>. I enjoy solving complex, real-world problems through clean, efficient software — 
+          from building agricultural portals to training ML models for candidate screening.
+        </p>
+        <p>
+          I'm actively seeking a <strong>Software Development Internship</strong> where I can contribute, 
+          collaborate, and grow alongside experienced engineers.
+        </p>
+        <div class="about-meta">
+          <div class="meta-item"><i class="fa-solid fa-graduation-cap"></i><span>B.Tech in CSE </span></div>
+          <div class="meta-item"><i class="fa-solid fa-location-dot"></i><span>Maharashtra, India</span></div>
+          <div class="meta-item"><i class="fa-solid fa-phone"></i><span>+91-9112658473</span></div>
+          <div class="meta-item"><i class="fa-solid fa-briefcase"></i><span>Open to Internships &amp; Full-time Roles</span></div>
+        </div>
+      </div>
+      <div class="about-stats reveal-right">
+        <div class="stat-card glass">
+          <span class="stat-num counter" data-target="6">0</span><span class="stat-plus">+</span>
+          <span class="stat-label">Projects Built</span>
+        </div>
+        <div class="stat-card glass">
+          <span class="stat-num counter" data-target="2">0</span>
+          <span class="stat-label">Internships</span>
+        </div>
+        <div class="stat-card glass">
+          <span class="stat-num counter" data-target="9">0</span>
+          <span class="stat-label">Certificates</span>
+        </div>
+        <div class="stat-card glass">
+          <span class="stat-num counter" data-target="14">0</span><span class="stat-plus">+</span>
+          <span class="stat-label">Technologies</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ░░░ SKILLS ░░░ -->
+<section id="skills" class="skills section-pad alt-bg">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="section-eyebrow">What I work with</p>
+      <h2 class="section-title"> <span class="gradient-text">Skills</span></h2>
+    </div>
+    <div class="skills-categories">
+
+      <div class="skill-group reveal">
+        <h3 class="skill-group-title"><i class="fa-solid fa-code"></i> Languages</h3>
+        <div class="skills-grid">
+          <div class="skill-card glass"><i class="fa-brands fa-python"></i><span>Python</span></div>
+          <div class="skill-card glass"><i class="fa-brands fa-java"></i><span>Java</span></div>
+          <div class="skill-card glass"><i class="fa-solid fa-c"></i><span>C++</span></div>
+        </div>
+      </div>
+
+      <div class="skill-group reveal">
+        <h3 class="skill-group-title"><i class="fa-solid fa-microchip"></i> CS Fundamentals</h3>
+        <div class="skills-grid">
+          <div class="skill-card glass"><i class="fa-solid fa-diagram-project"></i><span>DSA</span></div>
+          <div class="skill-card glass"><i class="fa-solid fa-cubes"></i><span>OOP</span></div>
+          <div class="skill-card glass"><i class="fa-solid fa-desktop"></i><span>Operating Systems</span></div>
+          <div class="skill-card glass"><i class="fa-solid fa-database"></i><span>DBMS</span></div>
+          <div class="skill-card glass"><i class="fa-solid fa-network-wired"></i><span>Computer Networks</span></div>
+        </div>
+      </div>
+
+      <div class="skill-group reveal">
+        <h3 class="skill-group-title"><i class="fa-solid fa-globe"></i> Web Development</h3>
+        <div class="skills-grid">
+          <div class="skill-card glass"><i class="fa-brands fa-html5"></i><span>HTML</span></div>
+          <div class="skill-card glass"><i class="fa-brands fa-css3-alt"></i><span>CSS</span></div>
+          <div class="skill-card glass"><i class="fa-brands fa-js"></i><span>JavaScript</span></div>
+          <div class="skill-card glass"><i class="fa-brands fa-react"></i><span>React.js</span></div>
+          <div class="skill-card glass"><i class="fa-brands fa-node-js"></i><span>Node.js</span></div>
+          <div class="skill-card glass"><i class="fa-solid fa-server"></i><span>Express.js</span></div>
+        </div>
+      </div>
+
+      <div class="skill-group reveal">
+        <h3 class="skill-group-title"><i class="fa-solid fa-brain"></i> Machine Learning</h3>
+        <div class="skills-grid">
+          <div class="skill-card glass"><i class="fa-solid fa-robot"></i><span>ML Basics</span></div>
+          <div class="skill-card glass"><i class="fa-solid fa-wand-magic-sparkles"></i><span>Generative AI</span></div>
+          <div class="skill-card glass"><i class="fa-solid fa-flask"></i><span>ML Libraries</span></div>
+        </div>
+      </div>
+
+      <div class="skill-group reveal">
+        <h3 class="skill-group-title"><i class="fa-solid fa-database"></i> Databases</h3>
+        <div class="skills-grid">
+          <div class="skill-card glass"><i class="fa-solid fa-database"></i><span>MySQL</span></div>
+          <div class="skill-card glass"><i class="fa-brands fa-envira"></i><span>MongoDB</span></div>
+          <div class="skill-card glass"><i class="fa-solid fa-table"></i><span>Database Design</span></div>
+          <div class="skill-card glass"><i class="fa-solid fa-arrows-rotate"></i><span>CRUD</span></div>
+        </div>
+      </div>
+
+      <div class="skill-group reveal">
+        <h3 class="skill-group-title"><i class="fa-solid fa-wrench"></i> Tools</h3>
+        <div class="skills-grid">
+          <div class="skill-card glass"><i class="fa-brands fa-git-alt"></i><span>Git</span></div>
+          <div class="skill-card glass"><i class="fa-brands fa-github"></i><span>GitHub</span></div>
+          <div class="skill-card glass"><i class="fa-solid fa-code"></i><span>LeetCode</span></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ░░░ PROJECTS ░░░ -->
+<section id="projects" class="projects section-pad">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="section-eyebrow">What I've built</p>
+      <h2 class="section-title"> <span class="gradient-text">Projects</span></h2>
+    </div>
+    <div class="project-filters reveal">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="web">Web Dev</button>
+      <button class="filter-btn" data-filter="ai">AI / ML</button>
+      <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+    </div>
+    <div class="projects-grid">
+
+      <article class="project-card glass reveal" data-category="web fullstack">
+        <div class="project-body">
+          <div class="project-tags">
+            <span class="tag">PHP</span><span class="tag">JavaScript</span><span class="tag">MySQL</span><span class="tag">HTML</span><span class="tag">CSS</span>
+          </div>
+          <h3>E-Kissan Web Portal</h3>
+          <p>Responsive agricultural web portal providing crop information, government schemes, and market updates for farmers — bridging the digital divide in rural communities.</p>
+          <ul class="project-features">
+            <li><i class="fa-solid fa-check"></i> MySQL database with full CRUD operations</li>
+            <li><i class="fa-solid fa-check"></i> Crop information &amp; government scheme hub</li>
+            <li><i class="fa-solid fa-check"></i> Responsive UI for low-bandwidth environments</li>
+          </ul>
+          <div class="project-actions">
+            <a href="https://github.com/sanketsawant72/EKissan_Portal" target="_blank" rel="noopener" class="btn btn-sm btn-outline"><i class="fa-brands fa-github"></i> GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card glass reveal" data-category="web fullstack">
+        <div class="project-body">
+          <div class="project-tags">
+            <span class="tag">Next.js</span><span class="tag">CSS</span><span class="tag">JavaScript</span>
+          </div>
+          <h3>Nalini Website</h3>
+          <p>Responsive business website showcasing products and company information, built with Next.js for optimal performance and SEO.</p>
+          <ul class="project-features">
+            <li><i class="fa-solid fa-check"></i> SEO-friendly pages with Next.js SSR</li>
+            <li><i class="fa-solid fa-check"></i> Optimized performance &amp; Core Web Vitals</li>
+            <li><i class="fa-solid fa-check"></i> Responsive product showcase layout</li>
+          </ul>
+          <div class="project-actions">
+            <a href="https://github.com/sanketsawant72/" target="_blank" rel="noopener" class="btn btn-sm btn-outline"><i class="fa-brands fa-github"></i> GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card glass reveal" data-category="fullstack web">
+        <div class="project-body">
+          <div class="project-tags">
+            <span class="tag">Node.js</span><span class="tag">Express.js</span><span class="tag">MongoDB</span><span class="tag">EJS</span>
+          </div>
+          <h3>Wanderlust (Airbnb Clone)</h3>
+          <p>Full-stack accommodation booking platform with user authentication, property listings, reviews, and image uploads — inspired by Airbnb.</p>
+          <ul class="project-features">
+            <li><i class="fa-solid fa-check"></i> User authentication &amp; session management</li>
+            <li><i class="fa-solid fa-check"></i> CRUD for listings, reviews &amp; image uploads</li>
+            <li><i class="fa-solid fa-check"></i> Responsive UI with EJS templating</li>
+          </ul>
+          <div class="project-actions">
+            <a href="https://github.com/sanketsawant72/" target="_blank" rel="noopener" class="btn btn-sm btn-outline"><i class="fa-brands fa-github"></i> GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card glass reveal" data-category="ai">
+        <div class="project-body">
+          <div class="project-tags">
+            <span class="tag">Python</span><span class="tag">NLP</span><span class="tag">Machine Learning</span>
+          </div>
+          <h3>Resume Screening System</h3>
+          <p>AI-based system that automatically screens resumes using NLP techniques and ML algorithms to rank and shortlist candidates based on job descriptions.</p>
+          <ul class="project-features">
+            <li><i class="fa-solid fa-check"></i> NLP-based text preprocessing &amp; extraction</li>
+            <li><i class="fa-solid fa-check"></i> ML algorithms for candidate ranking</li>
+            <li><i class="fa-solid fa-check"></i> Automated shortlisting pipeline</li>
+          </ul>
+          <div class="project-actions">
+            <a href="https://github.com/sanketsawant72/Resume_Screening_System" target="_blank" rel="noopener" class="btn btn-sm btn-outline"><i class="fa-brands fa-github"></i> GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card glass reveal" data-category="ai">
+        <div class="project-body">
+          <div class="project-tags">
+            <span class="tag">Python</span><span class="tag">Scikit-learn</span><span class="tag">Machine Learning</span>
+          </div>
+          <h3>Fake Account Detection System</h3>
+          <p>ML model that detects fake social media accounts using profile features. Applied feature engineering, data preprocessing, and classification algorithms.</p>
+          <ul class="project-features">
+            <li><i class="fa-solid fa-check"></i> Feature engineering on profile behavioral data</li>
+            <li><i class="fa-solid fa-check"></i> Multiple classifiers evaluated &amp; optimized</li>
+            <li><i class="fa-solid fa-check"></i> Data preprocessing pipeline with Scikit-learn</li>
+          </ul>
+          <div class="project-actions">
+            <a href="https://github.com/sanketsawant72/Fake_account_detection_using_ml" target="_blank" rel="noopener" class="btn btn-sm btn-outline"><i class="fa-brands fa-github"></i> GitHub</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+    <div class="projects-more reveal">
+      <a href="https://github.com/sanketsawant72/" target="_blank" rel="noopener" class="btn btn-outline">
+        <i class="fa-brands fa-github"></i> View All on GitHub
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ░░░ EXPERIENCE ░░░ -->
+<section id="experience" class="experience section-pad alt-bg">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="section-eyebrow">Where I've worked</p>
+      <h2 class="section-title"> <span class="gradient-text">Experience</span></h2>
+    </div>
+    <div class="timeline">
+
+      <div class="timeline-item reveal">
+        <div class="timeline-marker">
+          <div class="timeline-dot"><i class="fa-solid fa-brain"></i></div>
+          <div class="timeline-line"></div>
+        </div>
+        <div class="timeline-card glass">
+          <div class="timeline-card-header">
+            <div>
+              <h3>Machine Learning Intern</h3>
+              <span class="timeline-company">ADCET, Ashta</span>
+            </div>
+            <div class="timeline-meta">
+              <span class="timeline-date"><i class="fa-solid fa-calendar"></i> Jun 16 – Jul 4, 2025</span>
+              <span class="timeline-score badge-green"><i class="fa-solid fa-star"></i> 96.34 / 100</span>
+            </div>
+          </div>
+          <ul class="timeline-points">
+            <li>Completed Machine Learning internship using Python with hands-on model development</li>
+            <li>Worked on data preprocessing, feature preparation, and basic ML algorithms</li>
+            <li>Applied classification techniques and evaluated model performance on real datasets</li>
+            <li>Achieved outstanding performance score of 96.34/100</li>
+          </ul>
+          <div class="timeline-stack">
+            <span class="tag">Python</span><span class="tag">Scikit-learn</span>
+            <span class="tag">Pandas</span><span class="tag">NumPy</span><span class="tag">ML Algorithms</span>
+          </div>
+          <a href="data/internship/ML_Internship.png" target="_blank" class="btn btn-sm btn-outline">
+            <i class="fa-solid fa-certificate"></i> View Certificate
+          </a>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-marker">
+          <div class="timeline-dot"><i class="fa-brands fa-python"></i></div>
+          <div class="timeline-line"></div>
+        </div>
+        <div class="timeline-card glass">
+          <div class="timeline-card-header">
+            <div>
+              <h3>Python Development Intern</h3>
+              <span class="timeline-company">iNSYS Software Development & Training Center</span>
+            </div>
+            <div class="timeline-meta">
+              <span class="timeline-date"><i class="fa-solid fa-calendar"></i> Jun 2023 – Aug 2023</span>
+              <span class="timeline-score badge-blue"><i class="fa-solid fa-trophy"></i> Excellent</span>
+            </div>
+          </div>
+          <ul class="timeline-points">
+            <li>Learned Python programming fundamentals and software development practices</li>
+            <li>Performed data preprocessing using NumPy and Pandas</li>
+            <li>Implemented basic classification algorithms and model training</li>
+          </ul>
+          <div class="timeline-stack">
+            <span class="tag">Python</span><span class="tag">OOP</span><span class="tag">NumPy</span><span class="tag">Pandas</span>
+          </div>
+          <a href="data/internship/Insys_Internship_Certificate.jpg" target="_blank" class="btn btn-sm btn-outline">
+            <i class="fa-solid fa-certificate"></i> View Certificate
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ░░░ EDUCATION ░░░ -->
+<section id="education" class="education section-pad alt-bg">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="section-eyebrow">Academic background</p>
+      <h2 class="section-title"> <span class="gradient-text">Education</span></h2>
+    </div>
+    <div class="timeline">
+
+      <div class="timeline-item reveal">
+        <div class="timeline-marker">
+          <div class="timeline-dot"><i class="fa-solid fa-graduation-cap"></i></div>
+          <div class="timeline-line"></div>
+        </div>
+        <div class="timeline-card glass">
+          <div class="timeline-card-header">
+            <div>
+              <h3>B.Tech — Computer Engineering (IoT &amp; CSBT)</h3>
+              <span class="timeline-company">ADCET, Ashta</span>
+            </div>
+            <div class="timeline-meta">
+              <span class="timeline-date"><i class="fa-solid fa-calendar"></i> Pursuing</span>
+              <span class="timeline-score badge-green"><i class="fa-solid fa-star"></i> CGPA: 8.7 / 10</span>
+            </div>
+          </div>
+          <ul class="timeline-points">
+            <li>Specializing in Internet of Things (IoT) and Computer Science &amp; Business Technology</li>
+            <li>Core coursework: Data Structures, OOP, DBMS, Operating Systems, Computer Networks</li>
+            <li>Active in web development, ML projects, and technical certifications</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-marker">
+          <div class="timeline-dot"><i class="fa-solid fa-school"></i></div>
+          <div class="timeline-line"></div>
+        </div>
+        <div class="timeline-card glass">
+          <div class="timeline-card-header">
+            <div>
+              <h3>Diploma — Computer Engineering</h3>
+              <span class="timeline-company">Government Polytechnic Miraj</span>
+            </div>
+            <div class="timeline-meta">
+              <span class="timeline-date"><i class="fa-solid fa-calendar"></i> 2024</span>
+              <span class="timeline-score badge-green"><i class="fa-solid fa-star"></i> CGPA: 8.7 / 10</span>
+            </div>
+          </div>
+          <ul class="timeline-points">
+            <li>Completed diploma in Computer Engineering with strong academic performance</li>
+            <li>Foundation in programming, networking, and hardware fundamentals</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-marker">
+          <div class="timeline-dot"><i class="fa-solid fa-book"></i></div>
+          <div class="timeline-line"></div>
+        </div>
+        <div class="timeline-card glass">
+          <div class="timeline-card-header">
+            <div>
+              <h3>SSC</h3>
+              <span class="timeline-company">Shree Bhairavnath Vidyalaya, Shirasi</span>
+            </div>
+            <div class="timeline-meta">
+              <span class="timeline-date"><i class="fa-solid fa-calendar"></i> 2021</span>
+              <span class="timeline-score badge-blue"><i class="fa-solid fa-star"></i> 90%</span>
+            </div>
+          </div>
+          <ul class="timeline-points">
+            <li>Completed Secondary School Certificate with 90% — distinction in Mathematics and Science</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ░░░ CERTIFICATES ░░░ -->
+<section id="certificates" class="certificates section-pad">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="section-eyebrow">Verified credentials</p>
+      <h2 class="section-title"> <span class="gradient-text">Certificates</span></h2>
+    </div>
+    <div class="cert-providers reveal">
+
+      <button class="cert-provider-card glass" data-provider="oracle" aria-expanded="false">
+        <div class="cert-provider-icon icon-orange"><i class="fa-solid fa-database"></i></div>
+        <h3>Oracle</h3>
+        <p class="cert-count">3 Certificates</p>
+        <p class="cert-topics">Oracle AI Foundations · Generative AI</p>
+        <span class="cert-expand-hint">Click to view <i class="fa-solid fa-chevron-down"></i></span>
+      </button>
+
+      <button class="cert-provider-card glass" data-provider="infosys" aria-expanded="false">
+        <div class="cert-provider-icon icon-blue"><i class="fa-solid fa-graduation-cap"></i></div>
+        <h3>Infosys Springboard</h3>
+        <p class="cert-count">3 Certificates</p>
+        <p class="cert-topics">Artificial Intelligence · Data Science</p>
+        <span class="cert-expand-hint">Click to view <i class="fa-solid fa-chevron-down"></i></span>
+      </button>
+
+      <button class="cert-provider-card glass" data-provider="mongodb" aria-expanded="false">
+        <div class="cert-provider-icon icon-green"><i class="fa-brands fa-envira"></i></div>
+        <h3>MongoDB University</h3>
+        <p class="cert-count">3 Certificates</p>
+        <p class="cert-topics">CRUD · Aggregation · Indexing</p>
+        <span class="cert-expand-hint">Click to view <i class="fa-solid fa-chevron-down"></i></span>
+      </button>
+
+    </div>
+
+    <!-- Detail panel injected by JS -->
+    <div class="cert-detail-panel glass" id="cert-panel" hidden>
+      <div class="cert-panel-head">
+        <h3 id="cert-panel-title"></h3>
+        <button id="close-cert-panel" class="icon-btn" aria-label="Close certificate panel">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <div class="cert-panel-grid" id="cert-panel-grid"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ░░░ ACHIEVEMENTS ░░░ -->
+<section id="achievements" class="achievements section-pad alt-bg">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="section-eyebrow">Recognition & milestones</p>
+      <h2 class="section-title">My <span class="gradient-text">Achievements</span></h2>
+    </div>
+    <div class="achievements-grid">
+
+      <div class="achievement-card glass reveal">
+        <div class="ach-icon icon-yellow"><i class="fa-solid fa-star"></i></div>
+        <h3>ML Internship — 96.34%</h3>
+        <p>Top performer in the ML batch at ADCET, Ashta. Scored 96.34/100 — the highest in the cohort.</p>
+        <span class="ach-badge">Internship</span>
+      </div>
+
+      <div class="achievement-card glass reveal">
+        <div class="ach-icon icon-orange"><i class="fa-solid fa-cloud"></i></div>
+        <h3>3× Oracle Cloud Certified</h3>
+        <p>Earned Oracle OCI AI Professional, Generative AI Professional, and AI Vector Search certifications — valid through 2027.</p>
+        <span class="ach-badge">Certification</span>
+      </div>
+
+      <div class="achievement-card glass reveal">
+        <div class="ach-icon icon-green"><i class="fa-brands fa-envira"></i></div>
+        <h3>MongoDB University — 3 Courses</h3>
+        <p>Completed MongoDB Basics, Indexes, and Aggregation — demonstrating strong NoSQL database proficiency.</p>
+        <span class="ach-badge">Certification</span>
+      </div>
+
+      <div class="achievement-card glass reveal">
+        <div class="ach-icon icon-purple"><i class="fa-solid fa-award"></i></div>
+        <h3>Infosys Springboard — 3 Courses</h3>
+        <p>Completed Introduction to AI, Data Science, and Computer Vision 101 from Infosys Springboard.</p>
+        <span class="ach-badge">Certification</span>
+      </div>
+
+      <div class="achievement-card glass reveal">
+        <div class="ach-icon icon-blue"><i class="fa-brands fa-github"></i></div>
+        <h3>6+ Open Source Repositories</h3>
+        <p>Actively maintaining public GitHub repositories covering full-stack web and AI/ML projects with documented, clean code.</p>
+        <span class="ach-badge">Open Source</span>
+      </div>
+
+      <div class="achievement-card glass reveal">
+        <div class="ach-icon icon-pink"><i class="fa-solid fa-trophy"></i></div>
+        <h3>Python Internship — Excellent</h3>
+        <p>Rated Excellent by iNSYS Software Development & Training Center for performance in Python development internship.</p>
+        <span class="ach-badge">Internship</span>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ░░░ RESUME ░░░ -->
+<section id="resume" class="resume-section section-pad">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="section-eyebrow">Get my resume</p>
+      <h2 class="section-title">My <span class="gradient-text">Resume</span></h2>
+    </div>
+    <div class="resume-cta-center reveal">
+      <h3>Ready to hire a passionate developer?</h3>
+      <p>My resume covers education, skills, projects, internships, and certifications in detail.</p>
+      <div class="resume-btn-group">
+        <a href="assets/docs/Sanket_Sawant.pdf" download class="btn btn-primary btn-lg">
+          <i class="fa-solid fa-download"></i> Download Resume
+        </a>
+        <a href="assets/docs/Sanket_Sawant.pdf" target="_blank" class="btn btn-outline btn-lg">
+          <i class="fa-solid fa-eye"></i> Preview Online
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ░░░ CONTACT ░░░ -->
+<section id="contact" class="contact section-pad alt-bg">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="section-eyebrow">Let's connect</p>
+      <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info reveal-left">
+        <p class="contact-intro">I'm open to internship opportunities, collaborations, and interesting projects. Reach out anytime!</p>
+        <div class="contact-links">
+          <a href="mailto:sanketsawant0072@gmail.com" class="contact-link glass">
+            <div class="contact-link-icon icon-pink"><i class="fa-solid fa-envelope"></i></div>
+            <div><h4>Email</h4><span>sanketsawant0072@gmail.com</span></div>
+          </a>
+          <a href="https://www.linkedin.com/in/sanket-sawant72/" target="_blank" rel="noopener" class="contact-link glass">
+            <div class="contact-link-icon icon-blue"><i class="fa-brands fa-linkedin"></i></div>
+            <div><h4>LinkedIn</h4><span>linkedin.com/in/sanket-sawant72</span></div>
+          </a>
+          <a href="https://github.com/sanketsawant72/" target="_blank" rel="noopener" class="contact-link glass">
+            <div class="contact-link-icon icon-purple"><i class="fa-brands fa-github"></i></div>
+            <div><h4>GitHub</h4><span>github.com/sanketsawant72</span></div>
+          </a>
+          <a href="tel:+919112658473" class="contact-link glass">
+            <div class="contact-link-icon icon-green"><i class="fa-solid fa-phone"></i></div>
+            <div><h4>Phone</h4><span>+91-9112658473</span></div>
+          </a>
+          <div class="contact-link glass non-link">
+            <div class="contact-link-icon icon-orange"><i class="fa-solid fa-location-dot"></i></div>
+            <div><h4>Location</h4><span>Maharashtra, India</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="contact-form-wrap reveal-right">
+        <form id="contact-form" class="contact-form glass" action="https://formspree.io/f/mzdangqj" method="POST" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="cf-name">Your Name</label>
+              <div class="input-wrap">
+                <i class="fa-solid fa-user"></i>
+                <input type="text" id="cf-name" name="name" placeholder="John Doe" required autocomplete="name" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="cf-email">Email Address</label>
+              <div class="input-wrap">
+                <i class="fa-solid fa-envelope"></i>
+                <input type="email" id="cf-email" name="email" placeholder="john@example.com" required autocomplete="email" />
+              </div>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="cf-subject">Subject</label>
+            <div class="input-wrap">
+              <i class="fa-solid fa-tag"></i>
+              <input type="text" id="cf-subject" name="subject" placeholder="Internship Opportunity" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="cf-message">Message</label>
+            <div class="input-wrap textarea-wrap">
+              <i class="fa-solid fa-message"></i>
+              <textarea id="cf-message" name="message" rows="5" placeholder="Hi Sanket, I'd like to discuss..." required></textarea>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full" id="submit-btn">
+            <i class="fa-solid fa-paper-plane"></i> Send Message
+          </button>
+          <p class="form-feedback success" id="form-success" hidden>
+            <i class="fa-solid fa-circle-check"></i> Message sent! I'll reply within 24 hours.
+          </p>
+          <p class="form-feedback error" id="form-error" hidden>
+            <i class="fa-solid fa-circle-xmark"></i> Something went wrong. Please try again.
+          </p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ░░░ FOOTER ░░░ -->
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <p>B.Tech CE (IoT &amp; CSBT) — ADCET, Ashta<br/>Full Stack Developer · AI/ML Enthusiast</p>
+      <div class="footer-socials">
+        <a href="https://github.com/sanketsawant72/" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/sanket-sawant72/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="mailto:sanketsawant0072@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+      </div>
+    </div>
+    <div class="footer-nav">
+      <h4>Quick Links</h4>
+      <nav aria-label="Footer navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+    <div class="footer-contact">
+      <h4>Contact</h4>
+      <p><i class="fa-solid fa-envelope"></i> sanketsawant0072@gmail.com</p>
+      <p><i class="fa-solid fa-location-dot"></i> Maharashtra, India</p>
+      <a href="assets/docs/Sanket_Sawant.pdf" download class="btn btn-sm btn-outline mt-sm">
+        <i class="fa-solid fa-download"></i> Download CV
+      </a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Sanket Sawant. All rights reserved.</p>
+    
+  </div>
+</footer>
+
+<!-- Back to top -->
+<button id="back-to-top" class="back-to-top" aria-label="Back to top" hidden>
+  <i class="fa-solid fa-arrow-up"></i>
+</button>
+
+<script src="assets/js/script.js"></script>
+</body>
+</html>
