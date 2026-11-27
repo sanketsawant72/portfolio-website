@@ -79,10 +79,10 @@ document.querySelectorAll('.reveal, .reveal-left, .reveal-right').forEach(el => 
 const typingEl = document.getElementById('typing-text');
 const roles = [
   'Full Stack Developer',
-  'AI & ML Enthusiast',
-  'Backend Developer',
   'MERN Stack Developer',
-  'Problem Solver',
+  'AI & ML Engineer',
+  'Software Developer',
+  'Python Developer',
 ];
 let rIdx = 0, cIdx = 0, deleting = false;
 
@@ -169,6 +169,12 @@ const certData = {
         date:  'Oct 2025',
         image: 'data/certificates/oracle3.png'
       },
+      {
+        name:  'Oracle Cloud Data Science Associate',
+        desc:  'Oracle Certified Associate in Data Science on OCI. Issued 2025.',
+        date:  '2025',
+        image: 'data/certificates/oracle3.png'
+      },
     ]
   },
   infosys: {
@@ -176,19 +182,19 @@ const certData = {
     certs: [
       {
         name:  'Introduction to Artificial Intelligence',
-        desc:  'Course completion certificate. Issued August 21, 2023.',
+        desc:  'Course completion certificate. Issued August 2023.',
         date:  'Aug 2023',
         image: 'data/certificates/infosys1.png'
       },
       {
         name:  'Introduction to Data Science',
-        desc:  'Course completion certificate. Issued August 20, 2023.',
+        desc:  'Course completion certificate. Issued August 2023.',
         date:  'Aug 2023',
         image: 'data/certificates/infosys2.png'
       },
       {
-        name:  'Computer Vision 101',
-        desc:  'Course completion certificate. Issued August 22, 2023.',
+        name:  'Deep Learning Coursework',
+        desc:  'Course completion certificate for Deep Learning. Issued August 2023.',
         date:  'Aug 2023',
         image: 'data/certificates/infosys3.png'
       },

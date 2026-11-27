@@ -622,3 +622,52 @@ body.dark-theme .cert-item{background:var(--c-bg-alt)}
   display:flex;align-items:center;gap:.3rem;
 }
 .project-banner-stats i{font-size:.75rem}
+
+/* ── RESUME VARIANT CARDS ────────────────────────────────────────── */
+.resume-cta-center { text-align:center; }
+.resume-cta-center h3 { font-size:1.6rem;font-weight:800;color:var(--c-text);margin-bottom:.5rem }
+.resume-cta-center > p { color:var(--c-text-muted);margin-bottom:2rem }
+
+.resume-cards-grid {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:1.5rem;
+  max-width:900px;
+  margin:0 auto;
+}
+.resume-variant-card {
+  padding:1.75rem 1.5rem;
+  border-radius:var(--r-lg);
+  display:flex;flex-direction:column;align-items:center;
+  text-align:center;gap:.6rem;
+  border:1px solid var(--c-glass-border);
+  transition:all var(--t);
+}
+.resume-variant-card:hover { transform:translateY(-6px);box-shadow:var(--sh-md) }
+.resume-variant-icon {
+  width:56px;height:56px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  font-size:1.3rem;margin-bottom:.25rem;
+}
+.resume-variant-card h4 { font-size:1.05rem;font-weight:700;color:var(--c-text) }
+.resume-variant-card > p { font-size:.82rem;color:var(--c-text-muted);line-height:1.5 }
+.resume-variant-btns { display:flex;gap:.5rem;flex-wrap:wrap;justify-content:center;margin-top:.5rem }
+
+/* ── CIVICSENSE BANNER ───────────────────────────────────────────── */
+.civicsense-banner {
+  background:linear-gradient(135deg,#1a2d4a 0%,#1e4d7a 50%,#1565c0 100%);
+}
+.civicsense-banner::before {
+  content:'🏙️';
+  position:absolute;top:-10px;right:-10px;
+  font-size:7rem;opacity:.15;
+  transform:rotate(5deg);
+}
+
+/* ── RESPONSIVE: resume cards ───────────────────────────────────── */
+@media(max-width:768px) {
+  .resume-cards-grid { grid-template-columns:1fr }
+}
+@media(max-width:1024px) {
+  .resume-cards-grid { grid-template-columns:1fr 1fr }
+}
