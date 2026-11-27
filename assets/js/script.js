@@ -11,10 +11,13 @@ function applyTheme(theme) {
   body.classList.remove('light-theme', 'dark-theme');
   body.classList.add(theme + '-theme');
   themeIcon.className = theme === 'dark' ? 'fa-solid fa-sun' : 'fa-solid fa-moon';
-  localStorage.setItem('theme', theme);
+  try { localStorage.setItem('theme', theme); } catch { /* Storage may be blocked. */ }
 }
 
-applyTheme(localStorage.getItem('theme') || 'light');
+let savedTheme = 'light';
+try { savedTheme = localStorage.getItem('theme') || 'light'; } catch {}
+applyTheme(savedTheme === 'dark' ? 'dark' : 'light');
+document.getElementById('copyright-year').textContent = new Date().getFullYear();
 
 themeBtn.addEventListener('click', () => {
   applyTheme(body.classList.contains('dark-theme') ? 'light' : 'dark');
@@ -171,9 +174,9 @@ const certData = {
       },
       {
         name:  'Oracle Cloud Data Science Associate',
-        desc:  'Oracle Certified Associate in Data Science on OCI. Issued 2025.',
+        desc:  'Data Science certification. Preview not available.',
         date:  '2025',
-        image: 'data/certificates/oracle3.png'
+        image: null
       },
     ]
   },
@@ -253,8 +256,7 @@ document.querySelectorAll('.cert-provider-card').forEach(card => {
     certPanelTitle.textContent = data.title;
     certPanelGrid.innerHTML = data.certs.map(c => `
       <div class="cert-item">
-        <img src="${c.image}" alt="${c.name}" loading="lazy"
-             onclick="window.open('${c.image}','_blank')" />
+        ${c.image ? `<a href="${c.image}" target="_blank" rel="noopener"><img src="${c.image}" alt="${c.name}" loading="lazy" /></a>` : '<p class="certificate-unavailable">Certificate preview unavailable</p>'}
         <div class="cert-item-body">
           <h4>${c.name}</h4>
           <p>${c.desc}</p>
@@ -281,6 +283,7 @@ const formError     = document.getElementById('form-error');
 
 contactForm.addEventListener('submit', async (e) => {
   e.preventDefault();
+  if (!contactForm.reportValidity()) return;
   submitBtn.disabled = true;
   submitBtn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Sending…';
   formSuccess.hidden = true;

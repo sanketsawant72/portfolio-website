@@ -123,7 +123,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 .icon-pink{background:rgba(255,45,85,.12);color:#ff2d55}
 
 /* Scroll-reveal */
-.reveal,.reveal-left,.reveal-right{opacity:0;transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.reveal,.reveal-left,.reveal-right{opacity:1;transition:opacity .7s var(--ease),transform .7s var(--ease)}
 .reveal{transform:translateY(36px)}
 .reveal-left{transform:translateX(-36px)}
 .reveal-right{transform:translateX(36px)}
@@ -671,3 +671,6 @@ body.dark-theme .cert-item{background:var(--c-bg-alt)}
 @media(max-width:1024px) {
   .resume-cards-grid { grid-template-columns:1fr 1fr }
 }
+
+.certificate-unavailable{padding:2rem;color:var(--c-text-muted)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.reveal,.reveal-left,.reveal-right{transform:none}}
